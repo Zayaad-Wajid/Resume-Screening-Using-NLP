@@ -10,7 +10,9 @@ This project screens and ranks resumes against job descriptions using **Sentence
 - **Named entity extraction** (skills & experience) using a hybrid of spaCy + keyword heuristics.
 - **Front-end**: Streamlit app to upload a resume (.pdf, .docx, .txt) and compute a match against a pasted job description or against sampled jobs from your dataset.
 - Handles **large job dataset** by **sampling** a subset for embedding.
-
+- Dataset links:
+    **Job Dataset:** https://www.kaggle.com/datasets/ravindrasinghrana/job-description-dataset
+    **Resume Dataset:** https://www.kaggle.com/datasets/gauravduttakiit/resume-dataset
 ## Project Structure
 ```
 resume_screening_nlp/
