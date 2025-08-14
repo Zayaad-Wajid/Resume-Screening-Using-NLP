@@ -1,4 +1,4 @@
-# Resume Screening using NLP (VS Code Project)
+# Resume Screening using NLP
 
 This project screens and ranks resumes against job descriptions using **Sentence-Transformers** embeddings and **cosine similarity**. It also extracts basic entities (skills & experience) and provides a **Streamlit** front-end for uploading resumes and viewing matches.
 
